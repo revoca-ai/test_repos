@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "revoca"
+  ],
+  "enableAllProjectMcpServers": true
+}
